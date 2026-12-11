@@ -1,0 +1,17 @@
+archive,tool,dataset,threshold,jplag_min_tokens,jplag_similarity_field,dolos_kgram_length,dolos_kgrams_in_window
+appendix_b,jplag,conplag1,0.78,5,maxSimilarity,0,0
+appendix_b,dolos,conplag1,0.29,,,25,17
+appendix_b,jplag,conplag2,0.5,8,maxSimilarity,0,0
+appendix_b,dolos,conplag2,0.4,,,20,14
+appendix_b,jplag,irplag,0.27,6,averageSimilarity,0,0
+appendix_b,dolos,irplag,0.37,,,17,25
+appendix_b,jplag,progpedia19,0.83,5,averageSimilarity,0,0
+appendix_b,dolos,progpedia19,0.89,,,10,14
+legacy,jplag,conplag1,0.46,8,maxSimilarity,0,0
+legacy,dolos,conplag1,0.2,,,25,14
+legacy,jplag,conplag2,0.22,13,maxSimilarity,0,0
+legacy,dolos,conplag2,0.51,,,15,14
+legacy,jplag,irplag,0.27,5,averageSimilarity,0,0
+legacy,dolos,irplag,0.41,,,12,30
+legacy,jplag,progpedia19,0.83,5,averageSimilarity,0,0
+legacy,dolos,progpedia19,0.89,,,10,14
